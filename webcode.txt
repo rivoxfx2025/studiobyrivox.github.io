@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Studio by Rivox</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial,Helvetica,sans-serif;
+    }
+
+    body{
+      background:#0d0d0d;
+      color:white;
+    }
+
+    header{
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      flex-direction:column;
+      text-align:center;
+    }
+
+    h1{
+      font-size:70px;
+      letter-spacing:5px;
+    }
+
+    span{
+      color:#D4AF37;
+    }
+
+    p{
+      margin-top:15px;
+      color:#bbb;
+      font-size:20px;
+    }
+
+    .btn{
+      margin-top:30px;
+      text-decoration:none;
+      color:white;
+      border:2px solid #D4AF37;
+      padding:12px 30px;
+      border-radius:40px;
+      transition:.3s;
+    }
+
+    .btn:hover{
+      background:#D4AF37;
+      color:black;
+    }
+
+    section{
+      max-width:1100px;
+      margin:auto;
+      padding:80px 20px;
+    }
+
+    h2{
+      color:#D4AF37;
+      margin-bottom:20px;
+    }
+
+    .card{
+      background:#181818;
+      padding:20px;
+      border-radius:15px;
+      margin-bottom:20px;
+    }
+
+    footer{
+      text-align:center;
+      padding:40px;
+      color:#888;
+    }
+
+  </style>
+
+</head>
+<body>
+
+<header>
+
+<h1>STUDIO BY <span>RIVOX</span></h1>
+
+<p>Cinematic Video Editing • Videography • Poster Design</p>
+
+<a href="#projects" class="btn">View Portfolio</a>
+
+</header>
+
+<section>
+
+<h2>About</h2>
+
+<p>
+Welcome to Studio by Rivox. We create cinematic videos through
+professional videography, video editing, and creative storytelling.
+Every project is crafted with passion, precision, and attention to detail.
+</p>
+
+</section>
+
+<section id="projects">
+
+<h2>Featured Projects</h2>
+
+<div class="card">
+<h3>Project 01 - Eid-ul-Adha Event</h3>
+<p>Videography and video editing for a community celebration, delivering a cinematic highlight film.</p>
+</div>
+
+<div class="card">
+<h3>Project 02 - Indian Supercross Racing League</h3>
+<p>High-energy sports highlight edit featuring dynamic cuts and engaging storytelling.</p>
+</div>
+
+<div class="card">
+<h3>Project 03 - Baby Shower Event</h3>
+<p>Complete videography and same-day highlight edit with a cinematic finish.</p>
+</div>
+
+</section>
+
+<section>
+
+<h2>Services</h2>
+
+<div class="card">
+🎥 Videography
+</div>
+
+<div class="card">
+🎬 Video Editing
+</div>
+
+<div class="card">
+🎨 Poster Design
+</div>
+
+</section>
+
+<section>
+
+<h2>Contact</h2>
+
+<p>
+Instagram : @rivox.fx
+<br><br>
+WhatsApp : Your Number
+<br><br>
+Email : Your Email
+</p>
+
+</section>
+
+<footer>
+
+© 2026 Studio by Rivox
+
+</footer>
+
+</body>
+</html>
